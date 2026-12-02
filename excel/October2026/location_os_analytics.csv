@@ -1,0 +1,199 @@
+# ----------------------------------------
+# gose-city-app
+# Free-form-Free-form 1
+# 20261001-20261031
+# ----------------------------------------
+
+Date,Town/City,Country,Region,Operating system,New users,Returning users,Views
+,,,,,90,69,1246,Grand total
+20261001,Bengaluru,India,Karnataka,Windows,2,0,8
+20261001,Chiyoda City,Japan,Tokyo,Windows,1,0,2
+20261001,Gose,Japan,Nara,Android,0,1,2
+20261001,Nagoya,Japan,Aichi,iOS,0,1,0
+20261001,Osaka,Japan,Osaka,Windows,1,0,29
+20261002,(not set),Japan,Tokyo,Android,1,0,4
+20261002,(not set),Japan,Tokyo,Windows,1,0,16
+20261002,(not set),Japan,Tokyo,iOS,0,2,2
+20261002,Gose,Japan,Nara,Windows,1,0,16
+20261002,Katsuragi,Japan,Nara,iOS,0,1,0
+20261002,Kyoto,Japan,Kyoto,iOS,1,0,0
+20261002,Nagoya,Japan,Aichi,Windows,0,2,2
+20261002,Nagoya,Japan,Aichi,iOS,0,1,0
+20261002,Sakai,Japan,Osaka,Android,1,1,19
+20261003,(not set),Japan,(not set),iOS,1,0,2
+20261003,(not set),Japan,Tokyo,iOS,0,1,7
+20261003,Beirut,Lebanon,Beirut Governorate,Android,1,0,14
+20261003,Chiyoda City,Japan,Tokyo,Windows,1,0,2
+20261003,Himeji,Japan,Hyogo,Android,1,0,2
+20261003,Ikoma,Japan,Nara,Windows,1,0,12
+20261003,Kyoto,Japan,Kyoto,iOS,1,0,6
+20261003,Sakai,Japan,Osaka,iOS,1,0,27
+20261003,Takatori,Japan,Nara,Android,0,1,2
+20261003,Tokai,Japan,Aichi,Android,0,1,2
+20261003,Tondabayashi,Japan,Osaka,Android,0,1,4
+20261003,Toyonaka,Japan,Osaka,Android,1,0,6
+20261004,Kashiba,Japan,Nara,iOS,0,1,0
+20261004,Nara,Japan,Nara,Android,1,0,1
+20261004,Osaka,Japan,Osaka,Android,0,0,4
+20261004,Osaka,Japan,Osaka,iOS,1,0,33
+20261004,Tokorozawa,Japan,Saitama,Macintosh,1,0,4
+20261005,Bengaluru,India,Karnataka,iOS,0,1,2
+20261005,Iwaki,Japan,Fukushima,iOS,0,2,1
+20261005,Kobe,Japan,Hyogo,Android,2,0,4
+20261005,Nagoya,Japan,Aichi,Windows,0,2,19
+20261005,Osaka,Japan,Osaka,iOS,0,1,0
+20261006,(not set),Japan,Tokyo,Android,1,0,2
+20261006,Amagasaki,Japan,Hyogo,iOS,0,1,0
+20261006,Bengaluru,India,Karnataka,Windows,0,2,4
+20261006,Gose,Japan,Nara,Windows,1,0,2
+20261006,Kobe,Japan,Hyogo,iOS,1,0,0
+20261006,Nara,Japan,Nara,Android,1,0,2
+20261006,Nara,Japan,Nara,iOS,0,1,0
+20261006,Osaka,Japan,Osaka,Android,1,0,10
+20261006,Osaka,Japan,Osaka,Windows,1,0,2
+20261006,Shinjuku City,Japan,Tokyo,iOS,0,2,14
+20261006,Takatori,Japan,Nara,iOS,1,0,6
+20261007,(not set),Japan,(not set),iOS,1,0,12
+20261007,Bengaluru,India,Karnataka,Macintosh,0,2,1
+20261007,Bengaluru,India,Karnataka,Windows,0,1,4
+20261007,Gose,Japan,Nara,iOS,0,1,0
+20261007,Nagoya,Japan,Aichi,Windows,0,2,3
+20261007,Nagoya,Japan,Aichi,iOS,0,2,16
+20261007,Osaka,Japan,Osaka,Android,1,0,16
+20261007,Osaka,Japan,Osaka,iOS,0,2,2
+20261008,Bengaluru,India,Karnataka,Macintosh,0,2,6
+20261008,Bengaluru,India,Karnataka,Windows,0,2,20
+20261008,Chiyoda City,Japan,Tokyo,Android,1,0,6
+20261008,Higashiosaka,Japan,Osaka,Android,1,0,8
+20261008,Kashiba,Japan,Nara,Windows,1,0,4
+20261008,Katsuragi,Japan,Nara,Android,1,0,11
+20261008,Nagoya,Japan,Aichi,Android,1,0,25
+20261008,Osaka,Japan,Osaka,Windows,0,2,9
+20261008,Osaka,Japan,Osaka,iOS,0,4,12
+20261009,(not set),(not set),(not set),Linux,1,0,2
+20261009,(not set),Japan,Tokyo,iOS,1,0,1
+20261009,Ashiya,Japan,Hyogo,Android,0,1,26
+20261009,Birmingham,United States,Alabama,Windows,1,0,2
+20261009,Boardman,United States,Oregon,Windows,1,0,2
+20261009,Council Bluffs,United States,Iowa,Linux,1,0,2
+20261009,Glenview,United States,Illinois,Windows,1,0,2
+20261009,Hirakata,Japan,Osaka,Windows,1,0,2
+20261009,Nara,Japan,Nara,iOS,1,0,7
+20261009,Osaka,Japan,Osaka,Windows,0,1,14
+20261009,Sakai,Japan,Osaka,Windows,1,0,6
+20261009,Sakai,Japan,Osaka,iOS,1,1,0
+20261009,Yokohama,Japan,Kanagawa,Android,0,1,4
+20261010,Kawasaki,Japan,Kanagawa,Windows,1,0,2
+20261010,Nagoya,Japan,Aichi,Windows,1,0,12
+20261010,Osaka,Japan,Osaka,iOS,1,2,18
+20261010,Saitama,Japan,Saitama,iOS,0,1,0
+20261010,Setagaya City,Japan,Tokyo,iOS,0,1,4
+20261011,(not set),Japan,Tokyo,Android,0,1,4
+20261011,Chigasaki,Japan,Kanagawa,Android,1,0,9
+20261011,Yokkaichi,Japan,Mie,iOS,0,2,1
+20261012,Osaka,Japan,Osaka,iOS,1,1,0
+20261012,Oyama,Japan,Tochigi,iOS,0,2,1
+20261013,Jacksonville,United States,Florida,Windows,1,0,2
+20261013,Minato City,Japan,Tokyo,Windows,1,0,23
+20261013,Nara,Japan,Nara,Android,0,1,2
+20261013,Osaka,Japan,Osaka,Windows,1,2,38
+20261014,(not set),Japan,Tokyo,iOS,0,2,4
+20261014,Bengaluru,India,Karnataka,Windows,0,1,22
+20261014,Gose,Japan,Nara,Android,0,1,2
+20261014,Kawachinagano,Japan,Osaka,iOS,0,1,0
+20261015,(not set),Japan,Tokyo,Android,1,0,6
+20261015,Bengaluru,India,Karnataka,Android,0,1,2
+20261015,Bengaluru,India,Karnataka,Windows,0,2,2
+20261015,Bengaluru,India,Karnataka,iOS,0,1,0
+20261015,Katsuragi,Japan,Nara,iOS,1,1,0
+20261015,Nara,Japan,Nara,Android,1,0,2
+20261015,Osaka,Japan,Osaka,iOS,0,1,2
+20261015,Wakayama,Japan,Wakayama,Android,1,0,15
+20261016,Bengaluru,India,Karnataka,Windows,0,1,4
+20261016,Gose,Japan,Nara,Windows,0,1,2
+20261016,Nara,Japan,Nara,Android,0,1,2
+20261017,Chiyoda City,Japan,Tokyo,Windows,1,0,7
+20261017,Fukuoka,Japan,Fukuoka,Android,1,1,4
+20261017,Kawanishi,Japan,Hyogo,Windows,1,0,11
+20261017,Kyoto,Japan,Kyoto,iOS,0,1,0
+20261017,Osaka,Japan,Osaka,iOS,0,2,1
+20261018,Abiko,Japan,Chiba,iOS,0,2,2
+20261018,Katsuura,Japan,Chiba,iOS,0,2,2
+20261018,Kawanishi,Japan,Hyogo,Windows,0,1,13
+20261019,Kobe,Japan,Hyogo,Android,0,1,2
+20261019,Osaka,Japan,Osaka,Android,0,1,42
+20261019,Osaka,Japan,Osaka,Windows,0,1,2
+20261019,Shijonawate,Japan,Osaka,Android,1,0,7
+20261019,Shinjuku City,Japan,Tokyo,iOS,0,2,5
+20261019,Singapore,Singapore,(not set),Windows,1,0,2
+20261020,Osaka,Japan,Osaka,Android,0,1,13
+20261020,Osaka,Japan,Osaka,Windows,0,1,2
+20261020,Sagamihara,Japan,Kanagawa,Windows,1,0,18
+20261021,(not set),Japan,(not set),iOS,1,0,2
+20261021,Hanno,Japan,Saitama,Windows,1,0,2
+20261021,Minato City,Japan,Tokyo,Windows,1,0,17
+20261021,Nara,Japan,Nara,Android,0,2,4
+20261021,Osaka,Japan,Osaka,Windows,0,1,2
+20261021,Tsu,Japan,Mie,Windows,1,0,4
+20261021,Yamatotakada,Japan,Nara,Android,0,1,2
+20261022,(not set),Japan,(not set),iOS,1,0,2
+20261022,(not set),Japan,Saitama,iOS,1,0,4
+20261022,(not set),Japan,Tokyo,iOS,0,1,0
+20261022,Amagasaki,Japan,Hyogo,Windows,0,1,2
+20261022,Bengaluru,India,Karnataka,Android,2,1,13
+20261022,Bengaluru,India,Karnataka,Macintosh,0,2,4
+20261022,Kashiba,Japan,Nara,Windows,2,0,4
+20261022,Nara,Japan,Nara,iOS,0,1,0
+20261022,Osaka,Japan,Osaka,Windows,0,1,2
+20261023,(not set),Japan,Tokyo,iOS,0,2,5
+20261023,Bengaluru,India,Karnataka,Macintosh,0,1,18
+20261023,Bengaluru,India,Karnataka,Windows,0,1,10
+20261023,Gose,Japan,Nara,Windows,1,0,2
+20261023,Koto City,Japan,Tokyo,iOS,0,1,2
+20261023,Nagoya,Japan,Aichi,iOS,1,0,7
+20261023,Osaka,Japan,Osaka,Windows,0,1,2
+20261023,Osaka,Japan,Osaka,iOS,1,0,8
+20261024,Hiroshima,Japan,Hiroshima,Android,1,0,2
+20261024,Komatsu,Japan,Ishikawa,Android,0,1,3
+20261024,Sakai,Japan,Osaka,Android,1,0,16
+20261024,Shibuya,Japan,Tokyo,iOS,1,0,16
+20261024,Shinjuku City,Japan,Tokyo,iOS,0,0,15
+20261026,(not set),Japan,Tokyo,iOS,0,1,0
+20261026,Osaka,Japan,Osaka,iOS,0,2,10
+20261026,Wakayama,Japan,Wakayama,Windows,1,0,6
+20261027,Bengaluru,India,Karnataka,Android,0,2,20
+20261027,Gose,Japan,Nara,Windows,0,1,2
+20261027,Hamamatsu,Japan,Shizuoka,Windows,1,0,13
+20261027,Osaka,Japan,Osaka,Macintosh,1,0,6
+20261027,Osaka,Japan,Osaka,Windows,0,1,2
+20261028,(not set),Japan,Tokyo,iOS,1,0,12
+20261028,Bengaluru,India,Karnataka,Windows,0,1,19
+20261028,Inuyama,Japan,Aichi,iOS,1,1,31
+20261028,Koto City,Japan,Tokyo,iOS,0,2,9
+20261028,Nara,Japan,Nara,Android,0,1,2
+20261028,Shinjuku City,Japan,Tokyo,iOS,0,1,0
+20261028,Tsuyama,Japan,Okayama,iOS,0,2,2
+20261029,Bengaluru,India,Karnataka,Android,0,1,2
+20261029,Bengaluru,India,Karnataka,Macintosh,0,1,6
+20261029,Bengaluru,India,Karnataka,Windows,0,1,8
+20261029,Kitakyushu,Japan,Fukuoka,Windows,1,0,2
+20261029,Kobe,Japan,Hyogo,Android,0,1,10
+20261029,Minato City,Japan,Tokyo,iOS,0,1,0
+20261029,Nagasaki,Japan,Nagasaki,Windows,1,0,25
+20261030,Bengaluru,India,Karnataka,Android,0,2,9
+20261030,Bengaluru,India,Karnataka,Macintosh,0,1,2
+20261030,Bengaluru,India,Karnataka,Windows,0,3,4
+20261030,Daringibadi,India,Odisha,iOS,1,0,2
+20261030,Fukuoka,Japan,Fukuoka,Android,0,1,2
+20261030,Nagoya,Japan,Aichi,Windows,0,1,2
+20261030,Nagoya,Japan,Aichi,iOS,0,1,13
+20261030,Nara,Japan,Nara,iOS,0,1,0
+20261030,Osaka,Japan,Osaka,iOS,1,2,0
+20261030,Saitama,Japan,Saitama,Android,0,1,2
+20261030,Takatori,Japan,Nara,Android,0,1,2
+20261031,Gose,Japan,Nara,Android,0,1,2
+20261031,Kashiba,Japan,Nara,Android,0,1,2
+20261031,Nara,Japan,Nara,iOS,0,1,0
+20261031,Osaka,Japan,Osaka,Android,0,1,2
+20261031,Osaka,Japan,Osaka,iOS,1,0,10
+

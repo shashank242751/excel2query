@@ -1,0 +1,19 @@
+# ----------------------------------------
+# katsuragi-prod
+# Free-form-Free-form 1
+# 20261001-20261031
+# ----------------------------------------
+
+Date,Device category,New users,Returning users,Views
+,,18,6,228,Grand total
+20261023,desktop,3,2,27
+20261023,mobile,2,1,4
+20261026,desktop,4,3,53
+20261026,mobile,2,0,6
+20261027,desktop,3,2,61
+20261027,tablet,1,0,2
+20261028,desktop,0,1,20
+20261029,desktop,1,2,14
+20261030,desktop,2,2,36
+20261030,mobile,0,1,5
+

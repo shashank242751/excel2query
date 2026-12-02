@@ -1,0 +1,30 @@
+# ----------------------------------------
+# katsuragi-prod
+# Free-form-Free-form 1
+# 20261001-20261031
+# ----------------------------------------
+
+Date,Town/City,Country,Region,Operating system,New users,Returning users,Views
+,,,,,18,6,228,Grand total
+20261023,(not set),(not set),(not set),Android,2,0,4
+20261023,Bengaluru,India,Karnataka,Macintosh,1,2,9
+20261023,Bengaluru,India,Karnataka,Windows,2,0,18
+20261026,Bengaluru,India,Karnataka,Macintosh,0,2,1
+20261026,Bengaluru,India,Karnataka,Windows,1,0,2
+20261026,Koto City,Japan,Tokyo,Macintosh,0,1,4
+20261026,Minato City,Japan,Tokyo,Macintosh,1,0,17
+20261026,Misawa,Japan,Aomori,iOS,1,0,2
+20261026,Nago,Japan,Okinawa,Windows,1,0,13
+20261026,Osaka,Japan,Osaka,Windows,1,0,16
+20261026,Osaka,Japan,Osaka,iOS,1,0,4
+20261027,(not set),China,(not set),Linux,1,0,2
+20261027,Bengaluru,India,Karnataka,Windows,1,2,54
+20261027,Fukuoka,Japan,Fukuoka,iOS,1,0,2
+20261027,Osaka,Japan,Osaka,Windows,1,0,5
+20261028,Bengaluru,India,Karnataka,Windows,0,1,20
+20261029,Bengaluru,India,Karnataka,Macintosh,1,2,14
+20261030,Bengaluru,India,Karnataka,Macintosh,1,1,30
+20261030,Bengaluru,India,Karnataka,Windows,0,1,4
+20261030,Nagoya,Japan,Aichi,Windows,1,0,2
+20261030,Nagoya,Japan,Aichi,iOS,0,1,5
+

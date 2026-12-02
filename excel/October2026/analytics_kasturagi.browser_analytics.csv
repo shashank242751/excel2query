@@ -1,0 +1,19 @@
+# ----------------------------------------
+# katsuragi-prod
+# Free-form-Free-form 1
+# 20261001-20261031
+# ----------------------------------------
+
+Date,Browser,New users,Returning users,Views
+,,18,6,228,Grand total
+20261023,Chrome,4,2,15
+20261023,Edge,1,0,16
+20261026,Chrome,2,2,7
+20261026,Edge,2,0,29
+20261026,Safari,2,1,23
+20261027,Chrome,3,2,61
+20261027,Safari (in-app),1,0,2
+20261028,Chrome,0,1,20
+20261029,Chrome,1,2,14
+20261030,Chrome,2,3,41
+

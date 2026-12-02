@@ -1,0 +1,62 @@
+# ----------------------------------------
+# katsuragi-prod
+# Montly Browser ,Device and location-location_os_analytics
+# 20261101-20261130
+# ----------------------------------------
+
+Date,Town/City,Country,Region,Operating system,New users,Returning users,Views
+,,,,,20,10,311,Grand total
+20261107,East Hawkesbury,Canada,Ontario,Windows,2,0,4
+20261117,Kawasaki,Japan,Kanagawa,iOS,2,0,4
+20261104,Kanan,Japan,Osaka,Linux,1,0,2
+20261104,Wakayama,Japan,Wakayama,Windows,1,0,2
+20261107,Osaka,Japan,Osaka,Windows,1,1,17
+20261108,(not set),China,(not set),Macintosh,1,0,2
+20261110,Hamamatsu,Japan,Shizuoka,Windows,1,0,4
+20261110,Osaka,Japan,Osaka,Windows,1,3,15
+20261111,(not set),China,(not set),Windows,1,0,2
+20261112,Osaka,Japan,Osaka,Windows,1,1,8
+20261116,Ebetsu,Japan,Hokkaido,iOS,1,0,2
+20261117,Bengaluru,India,Karnataka,Windows,1,0,4
+20261117,Kochi,Japan,Kochi,iOS,1,0,2
+20261119,Oyama,Japan,Tochigi,Macintosh,1,0,8
+20261120,Toyono,Japan,Osaka,Macintosh,1,1,14
+20261122,(not set),China,(not set),Linux,1,0,2
+20261128,Osaka,Japan,Osaka,Windows,1,0,2
+20261130,Nara,Japan,Nara,Windows,1,0,8
+20261102,Bengaluru,India,Karnataka,Windows,0,1,10
+20261102,Shibuya,Japan,Tokyo,iOS,0,1,8
+20261103,Osaka,Japan,Osaka,iOS,0,1,2
+20261104,Bengaluru,India,Karnataka,Macintosh,0,1,4
+20261104,Bengaluru,India,Karnataka,Windows,0,1,30
+20261104,Otsu,Japan,Shiga,Windows,0,1,2
+20261106,Bengaluru,India,Karnataka,Windows,0,2,15
+20261106,Bengaluru,India,Karnataka,iOS,0,1,3
+20261109,Osaka,Japan,Osaka,iOS,0,1,2
+20261111,Bengaluru,India,Karnataka,Windows,0,1,4
+20261111,Osaka,Japan,Osaka,Windows,0,1,2
+20261111,Osaka,Japan,Osaka,iOS,0,1,4
+20261112,Osaka,Japan,Osaka,iOS,0,1,5
+20261113,Osaka,Japan,Osaka,Android,0,1,4
+20261113,Osaka,Japan,Osaka,Windows,0,1,4
+20261113,Osaka,Japan,Osaka,iOS,0,1,5
+20261115,Nagoya,Japan,Aichi,iOS,0,1,2
+20261116,Osaka,Japan,Osaka,Windows,0,1,6
+20261117,Nagoya,Japan,Aichi,Windows,0,1,2
+20261117,Shinjuku City,Japan,Tokyo,iOS,0,1,7
+20261119,Osaka,Japan,Osaka,Windows,0,2,23
+20261119,Osaka,Japan,Osaka,iOS,0,1,10
+20261120,Osaka,Japan,Osaka,Windows,0,2,10
+20261121,Nara,Japan,Nara,Windows,0,1,2
+20261121,Toyono,Japan,Osaka,Macintosh,0,1,8
+20261123,Toyono,Japan,Osaka,Macintosh,0,1,4
+20261124,Shizuoka,Japan,Shizuoka,iOS,0,1,8
+20261125,Osaka,Japan,Osaka,Windows,0,1,2
+20261125,Shinjuku City,Japan,Tokyo,iOS,0,1,4
+20261126,Kobe,Japan,Hyogo,Windows,0,1,2
+20261127,Osaka,Japan,Osaka,Windows,0,1,2
+20261128,Kikugawa,Japan,Shizuoka,iOS,0,1,2
+20261128,Osaka,Japan,Osaka,iOS,0,1,0
+20261130,Kobe,Japan,Hyogo,Windows,0,1,7
+20261130,Kobe,Japan,Hyogo,iOS,0,1,4
+
